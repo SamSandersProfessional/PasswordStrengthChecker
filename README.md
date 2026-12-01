@@ -1,6 +1,8 @@
 # PasswordStrengthChecker
 This project allows a user to input text and provides an estimate as to how long it would take to guess the password using brute force techniques.
 
+<img width="541" height="37" alt="image" src="https://github.com/user-attachments/assets/3bb989ce-6e73-4920-8f4f-dabc6257be34" />
+
 It sums together scores attributed to each character in the password. Each character is given a score depending on its complexity. The scores are:
 
 Lower Case Letter - 26 (1/26 chance of guessing)
