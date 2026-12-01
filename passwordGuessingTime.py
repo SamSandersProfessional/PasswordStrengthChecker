@@ -5,19 +5,13 @@ for character in userPassword:
     if character in "abcdefghijklmnopqrstuvwxyz":
         worstCasePasswordLength = worstCasePasswordLength + 26
         break
-
-for character in userPassword:
-    if character in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+    elif character in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
         worstCasePasswordLength = worstCasePasswordLength + 26
         break
-
-for character in userPassword:
-    if character in "0123456789":
+    elif character in "0123456789":
         worstCasePasswordLength = worstCasePasswordLength + 10
         break
-
-for character in userPassword:
-    if character in "!#$%&'()*+,-./:;<=>?@[\\]^_`{|}~":
+    elif character in "!#$%&'()*+,-./:;<=>?@[\\]^_`{|}~":
         worstCasePasswordLength = worstCasePasswordLength + 32
         break
         
@@ -26,6 +20,8 @@ totalCombinations = worstCasePasswordLength ** passwordLength
 
 guessRate = 1000000000
 secondsTaken = totalCombinations / guessRate
+
+print(secondsTaken)
 
 def guessTime(secondsTaken):
     minutes = secondsTaken / 60
@@ -50,4 +46,3 @@ def guessTime(secondsTaken):
         return str(int(years)) + " years"
 
 print("Estimated time to guess this password: " + guessTime(secondsTaken))
-        
