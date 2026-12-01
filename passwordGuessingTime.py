@@ -21,8 +21,6 @@ totalCombinations = worstCasePasswordLength ** passwordLength
 guessRate = 1000000000
 secondsTaken = totalCombinations / guessRate
 
-print(secondsTaken)
-
 def guessTime(secondsTaken):
     minutes = secondsTaken / 60
     hours = minutes / 60
